@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arhipilyhin9-cmd.github.io/berry-love/sitemap.xml
